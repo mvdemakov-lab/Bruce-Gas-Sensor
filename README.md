@@ -1,4 +1,7 @@
 # Bruce Gas Sensor — M5Stack CPlus2 + Unit MQ
+<p align="center">
+  <img src="media/gas-sensor-cplus2.jpeg" alt="Bruce Gas Sensor on M5Stack CPlus2" width="600">
+</p>
 
 <p align="center">
 
