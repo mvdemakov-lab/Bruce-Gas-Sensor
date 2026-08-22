@@ -2,6 +2,16 @@
 <p align="center">
   <img src="media/gas-sensor-cplus2.jpeg" alt="Bruce Gas Sensor on M5Stack CPlus2" width="600">
 </p>
+```markdown
+<p align="center">
+  <a href="https://github.com/mvdemakov-lab/Bruce-Gas-Sensor/releases/latest/download/Bruce-m5stack-cplus2.bin">
+    <img src="https://img.shields.io/badge/Download-Firmware-brightgreen?style=for-the-badge" alt="Download Firmware">
+  </a>
+  <a href="https://github.com/mvdemakov-lab/Bruce-Gas-Sensor/releases">
+    <img src="https://img.shields.io/badge/Releases-GitHub-blue?style=for-the-badge" alt="GitHub Releases">
+  </a>
+</p>
+```
 
 <p align="center">
 
