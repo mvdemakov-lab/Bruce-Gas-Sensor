@@ -5,7 +5,7 @@
 A dedicated gas monitoring interface for **M5Stack CPlus2** with **M5Stack Unit MQ**.
 
 <p align="center">
-  <img src="media/gas-sensor-cplus2.jpeg" alt="Bruce Gas Sensor — M5Stack CPlus2 and Unit MQ" width="600">
+  <img src="media/gas-sensor.jpg" alt="Bruce Gas Sensor — M5Stack CPlus2 and Unit MQ" width="600">
 </p>
 
 <p align="center">
@@ -506,5 +506,107 @@ The sensor state machine is intentionally simple:
                       ▼
                 ┌───────────┐
                 │ GAS ALARM │
-               
+                └───────────┘
 ```
+
+Returning below the warning threshold resets the alarm confirmation timer.
+
+---
+
+# 🧪 Project status
+
+## Current status
+
+**Working / tested:**
+
+* ✅ M5Stack CPlus2 support
+* ✅ Unit MQ communication
+* ✅ Sensor initialization
+* ✅ Continuous sensor heating
+* ✅ Warm-up screen
+* ✅ Real-time ADC readings
+* ✅ Voltage display
+* ✅ Temperature display
+* ✅ Baseline / deviation display
+* ✅ NORMAL state
+* ✅ WARNING state
+* ✅ GAS ALARM state
+* ✅ Alarm confirmation delay
+* ✅ Audible warning
+* ✅ Alarm mute
+* ✅ Back/exit controls
+* ✅ CPlus2-oriented UI
+
+The project has been tested on:
+
+**M5Stack CPlus2 + M5Stack Unit MQ**
+
+---
+
+# 🚀 Future improvements
+
+Possible future improvements include:
+
+* configurable gas thresholds;
+* configurable warm-up time;
+* sensor calibration screen;
+* storing calibration data;
+* selectable MQ sensor profiles;
+* historical readings;
+* ADC graph;
+* maximum/minimum readings;
+* adjustable alarm sound;
+* additional M5Stack devices;
+* additional Unit MQ sensor types.
+
+Pull requests and improvements are welcome.
+
+---
+
+# 🤝 Contributing
+
+If you have a better way to:
+
+* calibrate the sensor;
+* reduce false alarms;
+* improve the UI;
+* improve the warm-up process;
+* improve sensor stability;
+* support additional M5Stack hardware;
+
+feel free to open an issue or pull request.
+
+Issues, testing reports and hardware feedback are also welcome.
+
+---
+
+# 📜 License
+
+This project is based on the **Bruce firmware project**.
+
+Please see:
+
+```text
+LICENSE
+THIRD_PARTY.md
+```
+
+for licensing information and third-party component information.
+
+---
+
+# ⭐ Project
+
+GitHub repository:
+
+https://github.com/mvdemakov-lab/Bruce-Gas-Sensor
+
+If this project is useful to you, consider giving it a ⭐ on GitHub.
+
+---
+
+<p align="center">
+
+**M5Stack CPlus2 · Unit MQ · Bruce**
+
+</p>
