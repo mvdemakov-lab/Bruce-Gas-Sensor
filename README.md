@@ -5,7 +5,7 @@
 A dedicated gas monitoring interface for **M5Stack CPlus2** with **M5Stack Unit MQ**.
 
 <p align="center">
-  <img src="media/gas-sensor.jpeg" alt="Bruce Gas Sensor — M5Stack CPlus2 + Unit MQ" width="700">
+  <img src="media/gas-sensor-cplus2.jpeg" alt="Bruce Gas Sensor — M5Stack CPlus2 + Unit MQ" width="700">
 </p>
 
 <p align="center">
