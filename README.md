@@ -199,6 +199,62 @@ You will need:
 
 ### Recommended setup
 
+## ⚡ Installation
+
+### Option 1 — Flash the pre-built firmware
+
+The easiest way to get started is to use the pre-built firmware from the latest release.
+
+1. Download **`Bruce-m5stack-cplus2.bin`** using the **Download Firmware** button above.
+2. Connect the **M5Stack CPlus2** to your computer using USB.
+3. Put the device into bootloader mode if required.
+4. Flash the firmware to the device.
+
+You can use **esptool** from a terminal:
+
+```powershell
+esptool --chip esp32 --port COM3 --baud 921600 write-flash 0x0 Bruce-m5stack-cplus2.bin
+```
+
+Replace `COM3` with the actual COM port assigned to your M5Stack.
+
+If `esptool` is not available as a system command, you can also use the PlatformIO environment or the bundled `esptool` package.
+
+### Option 2 — Build from source
+
+Clone this repository:
+
+```bash
+git clone https://github.com/mvdemakov-lab/Bruce-Gas-Sensor.git
+cd Bruce-Gas-Sensor
+```
+
+Open the project in **VS Code with PlatformIO** and build the `m5stack-cplus2` environment.
+
+The resulting firmware can then be uploaded directly to the M5Stack CPlus2.
+
+---
+
+## 🔥 Unit MQ warm-up
+
+The **M5Stack Unit MQ** gas sensor requires a warm-up period before measurements become stable.
+
+After connecting the sensor, the firmware displays a warm-up screen while the sensor heater is running.
+
+Do not treat the first readings as reliable measurements.
+
+The exact warm-up time depends on the sensor, environment and previous operating state.
+
+For best results:
+
+* allow the sensor to warm up before evaluating readings;
+* keep environmental conditions reasonably stable;
+* allow additional time after powering the sensor on if accurate relative measurements are important;
+* use the baseline and deviation values shown by the firmware as relative indicators rather than calibrated gas concentration values.
+
+> **Important:** This project is intended for experimentation and monitoring. It is **not a certified gas detection or safety device**.
+
+
 Install:
 
 **Visual Studio Code**
